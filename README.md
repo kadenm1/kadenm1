@@ -1,24 +1,20 @@
-# Kaden Younis
+![Animated quantitative development banner](docs/assets/quant-banner.svg)
 
-Aspiring quantitative developer | Mathematics, Computer Science & Physics
+# Hi, I'm Kaden
 
-I'm studying A-level Maths, Physics and Computer Science. I'm starting with Python, building small programs that I can explain line by line, and plan to learn C++ as my programming skills develop.
+I'm a sixth-form student interested in how mathematics and software come together in electronic markets. My goal is to become a quantitative developer. Right now I'm learning Python and working towards modern C++.
 
-My goal is to build reliable software for quantitative finance and electronic trading. I'm interested in algorithms, probability, market data and performance engineering.
+[Explore my portfolio](https://kadenm1.github.io/kadenm1/) · [LinkedIn](https://www.linkedin.com/in/kaden-younis-156198385)
 
-[My portfolio](https://kadenm1.github.io/kadenm1/) · [LinkedIn](https://www.linkedin.com/in/kaden-younis-156198385)
+## Current learning
 
-## My learning roadmap
-
-- Python fundamentals and testing
-- Data structures and algorithms
-- Probability, statistics and numerical methods
-- C++ and systems programming
-- Trading simulations and market data engineering
+| Now | Next | Later |
+| --- | --- | --- |
+| Python fundamentals | C++, algorithms, testing | Trading systems and performance |
 
 ## Verified projects
 
 <!-- projects:start -->
 <!-- projects:end -->
 
-I'm building my first projects now. I will add them here once I can explain, test and reproduce the results.
+I publish original, tested work here when I can explain the implementation and reproduce the results.
