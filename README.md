@@ -1,14 +1,24 @@
-[![Kaden Younis. Quantitative finance and quantum computing, with an animated spiral galaxy.](docs/assets/galaxy.svg)](https://kadenm1.github.io/kadenm1/)
+# Kaden Younis
 
-I’m Kaden. I grew up in Dubai and now study Maths, Physics and Computer Science at sixth form in England. I’ve started writing small Python programs. The ones I enjoy most are the ones where I can work out the answer on paper and see if my code agrees.
+Aspiring quantitative developer | Mathematics, Computer Science & Physics
 
-I want to understand how trading firms build software. I’m also curious about quantum computing, especially how a calculation turns into a probability you can actually measure.
+I'm studying A-level Maths, Physics and Computer Science. I'm starting with Python, building small programs that I can explain line by line, and plan to learn C++ as my programming skills develop.
 
-[Explore my notebook](https://kadenm1.github.io/kadenm1/) · [Find me on LinkedIn](https://www.linkedin.com/in/kaden-younis-156198385)
+My goal is to build reliable software for quantitative finance and electronic trading. I'm interested in algorithms, probability, market data and performance engineering.
 
-## What I’m exploring
+[My portfolio](https://kadenm1.github.io/kadenm1/) · [LinkedIn](https://www.linkedin.com/in/kaden-younis-156198385)
 
-Why does a pair of dice make seven more often than six? What happens to the probability of measuring a one when you rotate a qubit? Those are the two questions I’m starting with.
+## My learning roadmap
+
+- Python fundamentals and testing
+- Data structures and algorithms
+- Probability, statistics and numerical methods
+- C++ and systems programming
+- Trading simulations and market data engineering
+
+## Verified projects
 
 <!-- projects:start -->
 <!-- projects:end -->
+
+I'm building my first projects now. I will add them here once I can explain, test and reproduce the results.
