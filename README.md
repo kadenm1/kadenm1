@@ -1,16 +1,14 @@
-## Hi there 👋
+[![Kaden Younis. Quantitative finance and quantum computing, with an animated spiral galaxy.](docs/assets/galaxy.svg)](https://kadenm1.github.io/kadenm1/)
 
-<!--
-**kadenm1/kadenm1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m Kaden. I grew up in Dubai and now study Maths, Physics and Computer Science at sixth form in England. I’ve started writing small Python programs. The ones I enjoy most are the ones where I can work out the answer on paper and see if my code agrees.
 
-Here are some ideas to get you started:
+I want to understand how trading firms build software. I’m also curious about quantum computing, especially how a calculation turns into a probability you can actually measure.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[Explore my notebook](https://kadenm1.github.io/kadenm1/) · [Find me on LinkedIn](https://www.linkedin.com/in/kaden-younis-156198385)
+
+## What I’m exploring
+
+Why does a pair of dice make seven more often than six? What happens to the probability of measuring a one when you rotate a qubit? Those are the two questions I’m starting with.
+
+<!-- projects:start -->
+<!-- projects:end -->
