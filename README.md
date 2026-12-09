@@ -15,7 +15,7 @@ I'm a sixth-form student interested in how mathematics and software come togethe
 ## Projects and learning builds
 
 <!-- projects:start -->
-- [Compound Interest Calculator](https://github.com/kadenm1/compound-interest-calculator) — my Python implementation with documented test results; corrections in progress.
+- [Compound Interest Calculator](https://github.com/kadenm1/compound-interest-calculator) — V2: my Python implementation improved from 2/6 to 5/6 original tests passed; further validation in progress.
 <!-- projects:end -->
 
 My portfolio contains my own source code, with separate test reports and review notes.

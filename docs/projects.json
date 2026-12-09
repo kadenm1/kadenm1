@@ -2,6 +2,6 @@
   {
     "name": "Compound Interest Calculator",
     "url": "https://github.com/kadenm1/compound-interest-calculator",
-    "summary": "My Python implementation of compound interest and recurring contributions. Includes annotated test results; validation correction in progress."
+    "summary": "V2: improved from 2/6 to 5/6 original tests passed through Boolean logic, exception handling and output formatting. Additional edge cases documented; further validation in progress."
   }
 ]
