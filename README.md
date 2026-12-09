@@ -6,6 +6,11 @@ I'm a sixth-form student interested in how mathematics and software come togethe
 
 [Explore my portfolio](https://kadenm1.github.io/kadenm1/) · [LinkedIn](https://www.linkedin.com/in/kaden-younis-156198385)
 
+<p align="center">
+  <img src="docs/assets/monte-carlo-paths.svg" width="394" alt="96 simulated price paths start at 100 and fan out into a histogram of final prices.">
+  <img src="docs/assets/volatility-surface.svg" width="394" alt="A gold expiry curve sweeps across a modelled implied volatility surface from one to twelve months.">
+</p>
+
 ## Current learning
 
 | Now | Next | Later |

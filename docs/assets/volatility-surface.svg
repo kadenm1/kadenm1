@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="410" viewBox="0 0 640 410" role="img" aria-labelledby="title desc">
+  <title id="title">Volatility surface</title>
+  <desc id="desc">An illustrative options surface. The height is annualised implied volatility, strike divided by spot runs across the front, and expiries span one to twelve months. A gold cross-section moves through expiry.</desc>
+  <defs>
+    <linearGradient id="night" x2="1" y2=".9">
+      <stop stop-color="#191a32"/><stop offset=".65" stop-color="#0e1322"/><stop offset="1" stop-color="#0c1423"/>
+    </linearGradient>
+    <radialGradient id="atmosphere">
+      <stop stop-color="#9270b9" stop-opacity=".22"/><stop offset="1" stop-color="#9270b9" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="edge" x2=".85" y2="1">
+      <stop stop-color="#9270b9" stop-opacity=".75"/><stop offset=".45" stop-color="#485568" stop-opacity=".55"/><stop offset="1" stop-color="#9270b9" stop-opacity=".43"/>
+    </linearGradient>
+    <clipPath id="frame"><rect x="1" y="1" width="638" height="408" rx="22"/></clipPath>
+    <!-- The surface is quadratic in strike and linear in maturity. Each expiry uses
+         the same parabola with an exact vertical scale and translation. -->
+    <path id="smile" d="M0,-163.6Q193.5,47.6 387,-88.7"/>
+    <linearGradient id="enamel" gradientUnits="userSpaceOnUse" x1="0" y1="-175" x2="453" y2="-31">
+      <stop stop-color="#af7ba7"/><stop offset=".18" stop-color="#796799"/><stop offset=".45" stop-color="#333960"/>
+      <stop offset=".74" stop-color="#33566a"/><stop offset="1" stop-color="#3f8e94"/>
+    </linearGradient>
+    <linearGradient id="wire" gradientUnits="userSpaceOnUse" x1="0" y1="-100" x2="480" y2="-60">
+      <stop stop-color="#f6d4df"/><stop offset=".30" stop-color="#d1acf3"/><stop offset=".63" stop-color="#a7a9ed"/><stop offset="1" stop-color="#90e1d9"/>
+    </linearGradient>
+    <linearGradient id="apron" x2="0" y2="1">
+      <stop stop-color="#a897ce" stop-opacity=".23"/><stop offset="1" stop-color="#6b78a3" stop-opacity=".015"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .title { font: 43px Georgia, 'Times New Roman', serif; letter-spacing: -1.7px; fill: #f7f2e9; }
+    .caption, .legend { font-family: system-ui, sans-serif; }
+    .caption { font-size: 18px; fill: #becbd6; }
+    .legend { font-size: 17px; fill: #d4dce6; }
+    .tick { font: 15px ui-monospace, 'DejaVu Sans Mono', monospace; fill: #a8bac9; }
+
+    .expiry { transform: translate(58px, -60.7px) scaleY(.785); }
+    @media screen and (prefers-reduced-motion: no-preference) {
+      .expiry { animation: follow-expiry 7.5s ease-in-out -2.7s infinite alternate; }
+    }
+    @keyframes follow-expiry {
+      from { transform: translate(0, 0) scaleY(1); }
+      to { transform: translate(116px, -121.5px) scaleY(.57); }
+    }
+
+  </style>
+  <g clip-path="url(#frame)">
+    <rect width="640" height="410" fill="url(#night)"/>
+    <ellipse cx="408" cy="208" rx="265" ry="135" fill="url(#atmosphere)"/>
+    <path d="M119,260.2h.2 M401,185.6h.2 M149.6,296.6h.2 M504.7,197.4h.2 M323.1,99.6h.2 M21.9,147.4h.2 M496.3,98.2h.2 M618.5,277.5h.2 M545,234h.2 M40.4,132.4h.2 M591.2,146.4h.2 M112.9,305.4h.2 M94.9,344.5h.2 M291.9,211.4h.2 M225.8,187.6h.2 M539.5,99.1h.2 M488.2,89.8h.2 M601.3,332.5h.2 M472.9,286h.2 M368.5,274.3h.2 M93.5,184.6h.2 M516.2,87.2h.2 M573.9,330.2h.2 M265.8,145.3h.2 M290.8,152.6h.2 M616.9,152.9h.2 M450.9,367.5h.2 M317.6,190h.2 M350.3,280.9h.2 M153.2,231.6h.2 M353.9,236.4h.2 M228.9,344.2h.2 M228,227.4h.2 M59.4,304h.2 M486.2,148.7h.2 M430,255.3h.2 M559.2,355.2h.2 M264.2,366.1h.2 M596.9,225h.2 M549.9,189.8h.2 M245.3,103.5h.2 M545.7,73.5h.2 M61.6,301.1h.2 M484.3,187h.2 M522.2,34.5h.2 M174.8,118.6h.2 M61.7,135.7h.2 M559.5,364.1h.2 M467.5,185.6h.2 M171.3,355.4h.2 M335.4,273.9h.2 M523,297.5h.2 M548.9,228.9h.2" stroke="#d4dfed" stroke-width="1.0" opacity="0.26" stroke-linecap="round"/>
+  <path d="M275.6,221.7h.2 M529.6,125h.2 M340.6,113.7h.2 M481,19.6h.2 M431.2,353.7h.2 M34.1,226.2h.2 M406.3,317.5h.2 M370.6,107h.2 M263.4,355.4h.2 M563.4,63.3h.2 M35.2,174.2h.2 M104.5,323h.2 M343.2,130.8h.2 M246.7,267.3h.2 M446.5,325.3h.2 M484.5,295.9h.2 M24.7,180.2h.2 M58.1,286.4h.2 M125.2,267.9h.2 M171.7,262.6h.2 M253.3,125.5h.2 M560.5,120.4h.2" stroke="#d4dfed" stroke-width="1.6" opacity="0.41" stroke-linecap="round"/>
+    <text x="29" y="55" class="title">Volatility <tspan font-style="italic">surface</tspan></text>
+    <text x="31" y="84" class="caption">Modelled implied volatility by strike and expiry</text>
+    <g transform="matrix(1 .105 0 1 74 296)">
+      <path d="M0,-0h387 M23.2,-16.4h387 M46.4,-32.8h387 M69.6,-49.2h387 M92.8,-65.6h387 M116,-82h387 M0,0l116,-82 M48.4,0l116,-82 M96.8,0l116,-82 M145.1,0l116,-82 M193.5,0l116,-82 M241.9,0l116,-82 M290.2,0l116,-82 M338.6,0l116,-82 M387,0l116,-82" fill="none" stroke="#9c96b5" stroke-opacity=".22" stroke-width=".85"/>
+      <path d="M0 0H387l116 -82M0 0V-168" fill="none" stroke="#c1bbd1" stroke-opacity=".57"/>
+      <path d="M-5 -59.5H0m-5 -59.5H0" stroke="#bcb9d2"/>
+      <path d="M0,-163.6Q193.5,47.6 387,-88.7L387,0H0Z" fill="url(#apron)"/>
+      <path d="M0,-163.6Q193.5,47.6 387,-88.7L503,-172Q309.5,-94.4 116,-214.8Z" fill="url(#enamel)" stroke="url(#wire)" stroke-opacity=".7" stroke-linejoin="round"/>
+      <path d="M0,-163.6L116,-214.8 M12.1,-150.8L128.1,-207.4 M24.2,-138.6L140.2,-200.5 M36.3,-127.1L152.3,-193.9 M48.4,-116.2L164.4,-187.8 M60.5,-106.1L176.5,-182 M72.6,-96.6L188.6,-176.6 M84.7,-87.8L200.7,-171.6 M96.8,-79.7L212.8,-166.9 M108.8,-72.3L224.8,-162.7 M120.9,-65.5L236.9,-158.9 M133,-59.5L249,-155.4 M145.1,-54.1L261.1,-152.3 M157.2,-49.4L273.2,-149.6 M169.3,-45.3L285.3,-147.3 M181.4,-42L297.4,-145.4 M193.5,-39.3L309.5,-143.9 M205.6,-37.3L321.6,-142.7 M217.7,-35.9L333.7,-142 M229.8,-35.3L345.8,-141.6 M241.9,-35.3L357.9,-141.6 M254,-36L370,-142 M266.1,-37.4L382.1,-142.8 M278.2,-39.5L394.2,-144 M290.2,-42.2L406.2,-145.6 M302.3,-45.7L418.3,-147.5 M314.4,-49.8L430.4,-149.9 M326.5,-54.6L442.5,-152.6 M338.6,-60L454.6,-155.7 M350.7,-66.2L466.7,-159.2 M362.8,-73L478.8,-163.1 M374.9,-80.5L490.9,-167.4 M387,-88.7L503,-172" fill="none" stroke="url(#wire)" stroke-width="1.05" opacity=".81"/>
+      <g fill="none" stroke="#e0d5f4" stroke-width="1" opacity=".67">
+        <use href="#smile" transform="translate(0,-0) scale(1 1.0000)"/>
+        <use href="#smile" transform="translate(7.2,-7.6) scale(1 0.9731)"/>
+        <use href="#smile" transform="translate(14.5,-15.2) scale(1 0.9463)"/>
+        <use href="#smile" transform="translate(21.8,-22.8) scale(1 0.9194)"/>
+        <use href="#smile" transform="translate(29,-30.4) scale(1 0.8925)"/>
+        <use href="#smile" transform="translate(36.2,-38) scale(1 0.8656)"/>
+        <use href="#smile" transform="translate(43.5,-45.6) scale(1 0.8387)"/>
+        <use href="#smile" transform="translate(50.8,-53.2) scale(1 0.8119)"/>
+        <use href="#smile" transform="translate(58,-60.7) scale(1 0.7850)"/>
+        <use href="#smile" transform="translate(65.2,-68.3) scale(1 0.7581)"/>
+        <use href="#smile" transform="translate(72.5,-75.9) scale(1 0.7312)"/>
+        <use href="#smile" transform="translate(79.8,-83.5) scale(1 0.7044)"/>
+        <use href="#smile" transform="translate(87,-91.1) scale(1 0.6775)"/>
+        <use href="#smile" transform="translate(94.2,-98.7) scale(1 0.6506)"/>
+        <use href="#smile" transform="translate(101.5,-106.3) scale(1 0.6238)"/>
+        <use href="#smile" transform="translate(108.8,-113.9) scale(1 0.5969)"/>
+        <use href="#smile" transform="translate(116,-121.5) scale(1 0.5700)"/>
+      </g>
+      <use href="#smile" fill="none" stroke="url(#wire)" stroke-width="1.7"/>
+      <g class="expiry" fill="none" stroke="#ffe3a1" stroke-linecap="round">
+        <use href="#smile" stroke-width="12" opacity=".075"/><use href="#smile" stroke-width="6" opacity=".19"/>
+        <use href="#smile" stroke-width="2.7"/>
+        <circle cx="193.5" cy="-39.3" r="6.4" stroke-width="1" opacity=".76"/>
+        <circle cx="193.5" cy="-39.3" r="2.9" fill="#fff1cd" stroke="none"/>
+      </g>
+      <path d="M0 0v5m193.5 -5v5M387 0v5m116 -87l5 1" stroke="#cec8de" stroke-opacity=".68" fill="none"/>
+    </g>
+    <g class="tick">
+      <text x="61" y="241" text-anchor="end">20%</text><text x="61" y="182" text-anchor="end">30%</text>
+      <text x="73" y="317" text-anchor="middle">0.8×</text><text x="268" y="337" text-anchor="middle">1.0×</text><text x="459" y="357" text-anchor="middle">1.2×</text>
+      <text x="481" y="339">1m</text><text x="585" y="270">12m</text>
+    </g>
+    <path d="M30 365H610" fill="none" stroke="#8b9cae" stroke-opacity=".29"/>
+    <path d="M31 391h28m-23 -5v9m8 -7v7m9 -9v9" stroke="#bbb1d6" stroke-width="1.5" fill="none"/>
+    <text x="72" y="395" class="legend">Strike ÷ spot</text>
+    <path d="M348 389h25" stroke="#ffdf9b" stroke-width="2.5"/><circle cx="360" cy="389" r="3" fill="#ffe7b5"/>
+    <text x="384" y="395" class="legend">Highlighted expiry</text>
+  </g>
+  <rect x="1" y="1" width="638" height="408" rx="22" fill="none" stroke="url(#edge)" stroke-width="1.5"/>
+</svg>
