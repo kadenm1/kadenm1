@@ -1,7 +1,12 @@
 [
   {
-    "name": "Compound Interest Calculator",
+    "name": "compound-interest-calculator",
     "url": "https://github.com/kadenm1/compound-interest-calculator",
     "summary": "V2: compound growth calculator with a planned 0% contribution-only savings mode. Improved from 2/6 to 5/6 original tests passed; zero-interest support and further validation pending."
+  },
+  {
+    "name": "apex-race-strategy-lab",
+    "url": "https://github.com/kadenm1/apex-race-strategy-lab",
+    "summary": "First Python prototype: a fixed linear fuel-correction calculator with session history. Seven reviewed cases passed, two known defects remain, and model calibration is not yet validated."
   }
 ]

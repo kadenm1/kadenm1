@@ -20,7 +20,16 @@ I'm a sixth-form student interested in how mathematics and software come togethe
 ## Projects and learning builds
 
 <!-- projects:start -->
-- [Compound Interest Calculator](https://github.com/kadenm1/compound-interest-calculator) — V2: my Python implementation improved from 2/6 to 5/6 original tests passed; further validation in progress.
+- [APEX True Pace calculator](https://github.com/kadenm1/apex-race-strategy-lab) — My first Python prototype applies a fixed linear fuel correction to a selected F1 lap and records session history. Seven reviewed cases passed and two known defects are documented.
+- [Compound Interest Calculator](https://github.com/kadenm1/compound-interest-calculator) — V2: my Python implementation improved from 2/6 to 5/6 original tests passed; further validation is in progress.
 <!-- projects:end -->
 
-My portfolio contains my own source code, with separate test reports and review notes.
+## Verified skills evidence
+
+These are beginner-level skills demonstrated in my submitted projects, not claims of mastery.
+
+- Python input validation and exception handling across two command-line programs.
+- Functions, lists and dictionaries in my True Pace calculator, including a two-calculation session history test.
+- Translating formulas into code for compound growth and a fixed linear fuel correction. The current model limits are documented.
+
+My public repositories contain my own submitted source files. Test design, review notes and some documentation use AI assistance and are kept separate from my code.
