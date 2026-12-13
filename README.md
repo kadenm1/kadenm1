@@ -21,7 +21,7 @@ I'm a sixth-form student interested in how mathematics and software come togethe
 
 <!-- projects:start -->
 - [F1 True Pace Calculator](https://github.com/kadenm1/f1-true-pace-calculator) — Python fuel-corrected lap-time model with session history: 8/8 original regression tests, 8/8 history checks and 8/12 additional edge cases passed. Includes original development evidence and documented limitations.
-- [Compound Interest Calculator](https://github.com/kadenm1/compound-interest-calculator) — V2: my Python implementation improved from 2/6 to 5/6 original tests passed; further validation is in progress.
+- [Compound Interest Calculator](https://github.com/kadenm1/compound-interest-calculator) — Completed learning project (V2): improved from 2/6 to 5/6 original tests passed; remaining limitations documented.
 <!-- projects:end -->
 
 ## Verified skills evidence
