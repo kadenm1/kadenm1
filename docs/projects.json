@@ -7,6 +7,11 @@
   {
     "name": "apex-race-strategy-lab",
     "url": "https://github.com/kadenm1/apex-race-strategy-lab",
-    "summary": "First Python prototype: a fixed linear fuel-correction calculator with session history. Seven reviewed cases passed, two known defects remain, and model calibration is not yet validated."
+    "summary": "Team race-strategy optimisation project in development; deterministic V1, probabilistic V2 and planned C++ benchmarking."
+  },
+  {
+    "name": "f1-true-pace-calculator",
+    "url": "https://github.com/kadenm1/f1-true-pace-calculator",
+    "summary": "Standalone Python fuel-corrected lap-time calculator with session history. 8/8 original regression tests and 8/8 history checks passed; 8/12 additional edge cases passed. Includes development evidence and documented limitations."
   }
 ]
